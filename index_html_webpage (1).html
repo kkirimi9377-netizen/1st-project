@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My First Multimedia Webpage</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f8ff;
+      margin: 0;
+      padding: 20px;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+    header {
+      background: #4a90e2;
+      color: white;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+    }
+    section {
+      background: white;
+      padding: 25px;
+      margin-top: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      color: #777;
+    }
+
+    .box {
+      width: 50px;
+      height: 50px;
+      background: #4a90e2;
+      position: relative;
+      animation: move 3s infinite alternate;
+      margin-top: 15px;
+    }
+    @keyframes move {
+      from { left: 0; }
+      to { left: 200px; }
+    }
+
+    .circle {
+      width: 40px;
+      height: 40px;
+      background: #e26a4a;
+      border-radius: 50%;
+      position: relative;
+      animation: bounce 1.5s infinite ease-in-out;
+      margin-top: 15px;
+    }
+    @keyframes bounce {
+      0% { top: 0; }
+      50% { top: 40px; }
+      100% { top: 0; }
+    }
+
+    /* Responsive iframe for YouTube */
+    .video-container {
+      position: relative;
+      padding-bottom: 56.25%; /* 16:9 aspect ratio */
+      padding-top: 25px;
+      height: 0;
+    }
+    .video-container iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My First Multimedia Webpage</h1>
+    <p>A simple webpage with text, animations, and a video.</p>
+  </header>
+
+  <section>
+    <h2>About This Page</h2>
+    <p>This webpage is created to share information in a clear and friendly way. It contains text, animations, and a video — all arranged to make everything easy to follow.</p>
+    <p>Feel free to scroll around, explore the features, and enjoy the simple design.</p>
+  </section>
+
+  <section>
+    <h2>Animations</h2>
+    <p>Below are two simple animations to add some life to the webpage.</p>
+    <p><strong>Animation 1:</strong> A square moving side to side.</p>
+    <div class="box"></div>
+    <p><strong>Animation 2:</strong> A circle bouncing up and down.</p>
+    <div class="circle"></div>
+  </section>
+
+  <section>
+    <h2>Video Example</h2>
+    <p>This is a sample embedded YouTube video displayed below.</p>
+    <div class="video-container">
+      <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 My Webpage</p>
+  </footer>
+</body>
+</html>
